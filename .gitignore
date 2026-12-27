@@ -1,6 +1,4 @@
-# ==========================================
-# Python (Backend)
-# ==========================================
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -22,59 +20,67 @@ wheels/
 .installed.cfg
 *.egg
 
-# Virtual Environments
+# Python virtual environments
+.venv/
 venv/
 env/
 ENV/
-.venv/
 
-# Testing & Coverage
+# Python testing
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 .tox/
 .nox/
 
-# ==========================================
-# React / Node.js (Frontend)
-# ==========================================
+# Node.js
 node_modules/
+.npm/
+.yarn/
+.pnpm-store/
+
+# Frontend build and tooling
 dist/
+dist-ssr/
 build/
 .next/
 out/
+.vite/
 .cache/
+coverage/
+*.tsbuildinfo
 .eslintcache
 .stylelintcache
 
 # Logs
+logs/
+*.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-# ==========================================
-# Environment Variables & Secrets
-# ==========================================
+# Environment variables and secrets
 .env
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+.env.*
+!.env.example
 *.pem
 *.key
 
-# ==========================================
-# IDEs, Editors & OS Files
-# ==========================================
-.vscode/
+# Editors
+.vscode/*
+!.vscode/extensions.json
 .idea/
-*.swp
-*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
 *~
 
-# macOS / Windows / Linux
+# Operating systems
 .DS_Store
 Thumbs.db
 ehthumbs.db
